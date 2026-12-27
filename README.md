@@ -19,7 +19,8 @@ python analyse.py
 
 ## Technologies
 Python, pandas
+
 ## Certificats
 - [Kaggle : Python](certificats/kaggle-python.jpeg)
 - [Kaggle : Pandas](certificats/kaggle-pandas.jpeg)
-- [IBM SkillsBuild : Artificial Intelligence Fundamentals](certificats/ibm-ai-fundamentals.pdf)
+- [IBM SkillsBuild : Artificial Intelligence Fundamentals](certificats/ibm-ai-fundamentals.jpeg)
